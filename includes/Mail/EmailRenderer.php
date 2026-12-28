@@ -59,7 +59,8 @@ final class EmailRenderer {
                     return $matches[0];
                 }
 
-                return '<table role="presentation" cellspacing="0" cellpadding="0" border="0" style="margin:22px 0;"><tr><td bgcolor="#176b55" style="border-radius:9px;text-align:center;"><a href="' . $safe_url . '" style="display:inline-block;padding:13px 22px;color:#fff;text-decoration:none;font-size:15px;font-weight:700;">' . esc_html__( 'Open your secure link', 'givoly' ) . '</a></td></tr></table>' . esc_html( $tail );
+                // Le bouton reste un élément en ligne : un tableau fermerait le paragraphe dans les clients e-mail.
+                return '<a href="' . $safe_url . '" style="display:inline-block;margin:22px 0;padding:13px 22px;background:#176b55;border-radius:9px;text-align:center;color:#fff;text-decoration:none;font-size:15px;font-weight:700;">' . esc_html__( 'Open your secure link', 'givoly' ) . '</a>' . esc_html( $tail );
             },
             $escaped
         );
