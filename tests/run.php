@@ -14,6 +14,7 @@ $files = [
     __DIR__ . '/test-migrations.php',
     __DIR__ . '/test-webhooks.php',
     __DIR__ . '/test-platform.php',
+    __DIR__ . '/test-email-format.php',
 ];
 
 foreach ( $files as $file ) {
